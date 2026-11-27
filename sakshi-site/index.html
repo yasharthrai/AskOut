@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>...</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <header class="top-hud" id="top-hud">
+      <div class="hud-progress-pill" id="hud-step-pill"></div>
+      <div class="hud-laughs-pill" id="hud-laughs-pill" aria-live="polite">
+        <span class="laughs-emoji" id="laughs-emoji"></span>
+        <span class="laughs-label" id="laughs-label"></span>
+        <strong class="laughs-count" id="laughs-count">0</strong>
+      </div>
+    </header>
+
+    <div class="progress-track-wrap" aria-hidden="true">
+      <div class="progress-track-fill" id="progress-track-fill"></div>
+    </div>
+
+    <main class="screen-stage" id="screen-stage" aria-live="polite"></main>
+
+    <nav class="dev-step-bar" id="dev-step-bar"></nav>
+  </div>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
